@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About me
 
-- 🇧🇷 Software Engineer from Rio Grande do Sul, Brazil — open to remote or relocation
+- 🇧🇷 Software Engineer from Rio Grande do Sul, Brazil
 - ⚙️ Focused on backend & distributed systems, with full-stack range
 - 🔀 Polyglot languages for me are just tools :)
 - 🐧 Daily driver: Arch Linux + NeoVim
