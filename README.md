@@ -16,7 +16,6 @@
 - 🇧🇷 Software Engineer from Rio Grande do Sul, Brazil — open to remote or relocation
 - ⚙️ Focused on backend & distributed systems, with full-stack range
 - 🔀 Polyglot languages for me are just tools :)
-- 🧱 Main stack: **Node.js · TypeScript · React · Java/Spring Boot · PostgreSQL · Redis · Docker · AWS**
 - 🐧 Daily driver: Arch Linux + NeoVim
 
 ---
